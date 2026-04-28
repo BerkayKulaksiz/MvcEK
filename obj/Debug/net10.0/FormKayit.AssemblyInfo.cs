@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FormKayit")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4f6231776d55d2ec481c70dd03254db68b82954e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cfd27cc4a02be71249b6d8792e3b1b4a3f6e5fb3")]
 [assembly: System.Reflection.AssemblyProductAttribute("FormKayit")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FormKayit")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
