@@ -15,8 +15,8 @@ public class HomeController : Controller
     {
         return View();
     }
-    [HttpGet]
-    public IActionResult VeriGet(string okulno,string ad,string soyad, string bolum, string ders, string not)
+    [HttpPost]
+    public IActionResult VeriAlGet(string okulno,string ad,string soyad, string bolum, string ders, string not)
     {
         return Content("Okul no = " +okulno +"\n"+ "İsim = "+ ad +"\n"+ "Soyisim = "+ soyad +"\n"+ "Bölüm = "+ bolum +"\n"+ "Ders = "+ ders +"\n"+ "Not = "+ not);
     }

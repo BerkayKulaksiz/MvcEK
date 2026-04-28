@@ -17,7 +17,6 @@ C:\Users\PC 09\Desktop\FormKayit\obj\Debug\net10.0\FormKayit.RazorAssemblyInfo.c
 C:\Users\PC 09\Desktop\FormKayit\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
 C:\Users\PC 09\Desktop\FormKayit\obj\Debug\net10.0\scopedcss\bundle\FormKayit.styles.css
 C:\Users\PC 09\Desktop\FormKayit\obj\Debug\net10.0\scopedcss\projectbundle\FormKayit.bundle.scp.css
-C:\Users\PC 09\Desktop\FormKayit\obj\Debug\net10.0\compressed\r5zdg95ep2-b9sayid5wm.gz
 C:\Users\PC 09\Desktop\FormKayit\obj\Debug\net10.0\compressed\v0lrqdz0g9-61n19gt1b8.gz
 C:\Users\PC 09\Desktop\FormKayit\obj\Debug\net10.0\compressed\js70ypk6x8-xtxxf3hu2r.gz
 C:\Users\PC 09\Desktop\FormKayit\obj\Debug\net10.0\compressed\tknzisuez7-bqjiyaj88i.gz
@@ -90,3 +89,5 @@ C:\Users\PC 09\Desktop\FormKayit\obj\Debug\net10.0\refint\FormKayit.dll
 C:\Users\PC 09\Desktop\FormKayit\obj\Debug\net10.0\FormKayit.pdb
 C:\Users\PC 09\Desktop\FormKayit\obj\Debug\net10.0\FormKayit.genruntimeconfig.cache
 C:\Users\PC 09\Desktop\FormKayit\obj\Debug\net10.0\ref\FormKayit.dll
+C:\Users\PC 09\Desktop\FormKayit\obj\Debug\net10.0\FormKayit.sourcelink.json
+C:\Users\PC 09\Desktop\FormKayit\obj\Debug\net10.0\compressed\r5zdg95ep2-tvmfi6xrdj.gz
